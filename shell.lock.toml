@@ -1,0 +1,12 @@
+# Halo: a frosted ink card whose ring lights up as you type.
+background       = "#090a11"
+background-alpha = 0.82
+text             = "#f3f2f9"
+placeholder      = "#8a8ead"
+text-error       = "#ff95a4"
+border           = "rgba(23263aff) rgba(7a7e9cff) 45deg"
+border-active    = "rgba(ffb08fff) rgba(ff7f86ff) rgba(b59cffff) rgba(8fd3ffff) rgba(ffb08fff) 45deg"
+border-error     = "#ff95a4"
+border-alpha     = 1.0
+selection        = "#ff9b8c"
+selection-alpha  = 0.40

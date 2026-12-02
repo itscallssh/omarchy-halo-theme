@@ -1,0 +1,13 @@
+# Halo: a frosted ink card ringed in peach, coral, lilac and ice.
+background                = "#0c0e16"
+background-alpha          = 1.0
+text                      = "#ecebf4"
+border                    = "rgba(ffb08fff) rgba(ff7f86ff) rgba(b59cffff) rgba(8fd3ffff) rgba(ffb08fff) 45deg"
+border-alpha              = 1.0
+scrim                     = "#06070c"
+scrim-alpha               = 0.55
+selected-background       = "#ff9b8c"
+selected-background-alpha = 0.14
+selected-text             = "#ffcf86"
+selected-border           = "rgba(ffb08fff) rgba(ff7f86ff) rgba(b59cffff) rgba(8fd3ffff) rgba(ffb08fff) 45deg"
+selected-border-alpha     = 0.55
