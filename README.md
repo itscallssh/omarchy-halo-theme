@@ -7,6 +7,8 @@ and a light that runs from peach through coral and lilac to ice. The focused
 window wears a ring of that light that slowly circles it, and the four
 original 4K backgrounds each have their own intro and a seamless loop.
 
+![Halo on the desktop](preview.png)
+
 ![Halo](backgrounds/1-halo.jpg)
 
 | Flux | Corona | Veil |
@@ -17,7 +19,7 @@ original 4K backgrounds each have their own intro and a seamless loop.
 
 - **Palette**: deep ink (`#0c0e16`), cool white text (`#ecebf4`), a coral
   peach accent (`#ff9b8c`) and a bright, modern terminal palette: rose, mint,
-  apricot, sky, lilac and aqua. Every colour reads at 4.5:1 or better on the
+  apricot, sky, lilac and aqua. Every colour reads at 4:1 or better on the
   background.
 - **Ring of light**: the focused window's border runs peach, coral, lilac,
   ice and back to peach, and circles the window once every ten seconds. A soft
