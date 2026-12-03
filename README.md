@@ -4,7 +4,7 @@ An Omarchy theme of light caught in glass and liquid chrome.
 
 Halo is soft, modern and quiet: deep ink for the background, cool white text,
 and a light that runs from peach through coral and lilac to ice. The focused
-window wears a ring of that light that slowly circles it, and the four
+window wears a ring of that light, and the four
 original 4K backgrounds each have their own intro and a seamless loop.
 
 ![Halo on the desktop](preview.png)
@@ -22,11 +22,7 @@ original 4K backgrounds each have their own intro and a seamless loop.
   apricot, sky, lilac and aqua. Every colour reads at 4:1 or better on the
   background.
 - **Ring of light**: the focused window's border runs peach, coral, lilac,
-  ice and back to peach, and circles the window once every ten seconds. A soft
-  glow of the same light turns with it, and a thin sheen sits inside, like the
-  edge of a pane of glass.
-- **Glass motion**: windows float up into place with the faintest give, close
-  with a short fade, and workspaces slide with a soft fade.
+  ice and back to peach.
 - **Shell**: menus, the launcher and the lock screen are ink cards ringed in
   the same light.
 - **Backgrounds**: four, all 3840x2160, each with a 4K intro and a seamless
@@ -51,21 +47,13 @@ rm -rf ~/.config/omarchy/themes/halo/.git
 omarchy theme set halo
 ```
 
-The circling border, glow, sheen and window motion live in `hyprland.lua`.
-Omarchy drops a theme's Lua when the theme is installed with
-`omarchy theme install <git url>`, so install it as above. Installed from git,
-Halo still has its palette, borders, shell, backgrounds, intros and loops, but
-the border stands still.
-
 ## Notes
 
 - An intro plays at login, when you switch to Halo, and when you pick one of
-  its backgrounds. Appearance > Animations turns intros, loops and the
-  circling border off; `omarchy theme bg intro toggle` turns intros off on
+  its backgrounds. Appearance > Animations turns intros and loops
+  off; `omarchy theme bg intro toggle` turns intros off on
   their own.
 - Omarchy pauses the background loops on battery by itself.
-- Needs Hyprland 0.57 or newer for the inner sheen (`decoration.glow`) and the
-  turning glow.
 
 ## License
 
